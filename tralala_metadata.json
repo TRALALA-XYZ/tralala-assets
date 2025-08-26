@@ -1,0 +1,25 @@
+{
+  "name": "Tralala",
+  "symbol": "TRALA",
+  "description": "The official Tralala (TRALA) meme coin inspired by KnowYourMeme's legendary 'tralalala' — fun, goofy, and unstoppable vibes.",
+  "image": "https://raw.githubusercontent.com/TRALALA-XYZ/tralala-assets/main/tralala_logo.png",
+  "attributes": [
+    { "trait_type": "Category", "value": "Meme" },
+    { "trait_type": "Vibes", "value": "Goofy" }
+  ],
+  "properties": {
+    "files": [
+      {
+        "uri": "https://raw.githubusercontent.com/TRALALA-XYZ/tralala-assets/main/tralala_logo.png",
+        "type": "image/png"
+      }
+    ],
+    "category": "image",
+    "creators": [
+      {
+        "address": "5mg3oYwXj73gU7NRzPot29eUwDAP2yvtsqF2gby664f7",
+        "share": 100
+      }
+    ]
+  }
+}
